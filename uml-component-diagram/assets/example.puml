@@ -1,0 +1,22 @@
+@startuml
+skinparam componentStyle uml2
+title Composants – Librairie en ligne
+
+package "Front" {
+  [Application Web] as web
+}
+package "Back" {
+  [Service Catalogue] as cat
+  [Service Panier] as pan
+  [Service Paiement] as pay
+}
+database "Base Ouvrages" as db
+() "IRecherche" as ir
+() "IPaiement" as ip
+cat -() ir
+pay -() ip
+web --( ir
+pan --( ip
+web ..> pan : <<use>>
+cat --> db
+@enduml

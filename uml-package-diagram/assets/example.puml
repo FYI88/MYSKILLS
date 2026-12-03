@@ -1,0 +1,19 @@
+@startuml
+title Packages – Librairie en ligne
+package "Présentation" as pres {
+}
+package "Métier" as met {
+  package "Catalogue" as cat {
+  }
+  package "Commandes" as cmd {
+  }
+  package "Paiement" as pay {
+  }
+}
+package "Persistance" as per {
+}
+pres ..> met : <<import>>
+cmd ..> cat : <<access>>
+cmd ..> pay : <<access>>
+met ..> per : <<use>>
+@enduml

@@ -1,0 +1,63 @@
+@startuml
+left to right direction
+hide empty members
+skinparam classAttributeIconSize 0
+title Diagramme de classes – Librairie en ligne
+
+abstract class Internaute {
+  - id : int
+  - email : String
+}
+class Visiteur
+class Client {
+  - nom : String
+  - adresse : String
+}
+Internaute <|-- Visiteur
+Internaute <|-- Client
+
+class Ouvrage {
+  - isbn : String
+  - titre : String
+  - datePublication : Date
+  - langue : String
+  - prix : float
+  + estDisponible() : boolean
+}
+class Auteur {
+  - nom : String
+}
+class Editeur {
+  - nom : String
+}
+class Commentaire {
+  - texte : String
+  - note : int
+}
+class Panier {
+  + ajouter(o : Ouvrage, q : int)
+  + total() : float
+}
+class LignePanier {
+  - quantité : int
+}
+class Commande {
+  - date : Date
+  - statut : StatutCommande
+}
+enum StatutCommande {
+  EN_COURS
+  PAYEE
+  EXPEDIEE
+}
+
+Ouvrage "1..*" -- "1..*" Auteur : écrit par >
+Ouvrage "*" --> "1" Editeur : publié par >
+Ouvrage "1" *-- "0..*" Commentaire
+Client "1" -- "0..*" Commentaire : rédige >
+Client "1" -- "1" Panier : possède >
+Panier "1" *-- "0..*" LignePanier
+LignePanier "*" --> "1" Ouvrage
+Client "1" -- "0..*" Commande : passe >
+Commande --> StatutCommande
+@enduml

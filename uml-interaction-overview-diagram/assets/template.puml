@@ -1,0 +1,12 @@
+@startuml
+' TODO: each ref node is a sequence diagram that must exist (or be planned).
+title TODO titre
+start
+#LightYellow:ref\nInteraction 1;
+if (Condition ?) then (oui)
+  #LightYellow:ref\nInteraction 2;
+else (non)
+  #LightYellow:ref\nInteraction 3;
+endif
+stop
+@enduml

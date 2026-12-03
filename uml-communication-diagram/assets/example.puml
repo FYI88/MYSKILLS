@@ -1,0 +1,8 @@
+@startuml
+title Communication – Recherche rapide d'un ouvrage
+object ":Internaute" as I
+object ":Site Web" as S
+object ":Catalogue" as C
+I -- S : "1: lancerRechercheRapide(motsClés) ->\n2: afficherPageRésultats(liste) <-\n3: sélectionnerOuvrage(id) ->\n4: afficherFiche(fiche) <-"
+S -- C : "1.1: liste := rechercher(motsClés) ->\n3.1: fiche := getFiche(id) ->"
+@enduml

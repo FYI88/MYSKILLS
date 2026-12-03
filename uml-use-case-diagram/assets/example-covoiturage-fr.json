@@ -1,0 +1,40 @@
+{
+  "title": "Diagramme de cas d'utilisation — Application de covoiturage",
+  "system": "Application de covoiturage",
+  "actors": [
+    {"id": "user", "name": "Utilisateur"},
+    {"id": "driver", "name": "Conducteur"},
+    {"id": "passenger", "name": "Passager"},
+    {"id": "admin", "name": "Administrateur", "side": "right"},
+    {"id": "maps", "name": "Service de cartographie", "kind": "system", "side": "right"}
+  ],
+  "use_cases": [
+    {"id": "signup", "name": "Créer un compte"},
+    {"id": "login", "name": "S'authentifier"},
+    {"id": "publish", "name": "Publier un trajet"},
+    {"id": "search", "name": "Rechercher un trajet"},
+    {"id": "book", "name": "Réserver une place"},
+    {"id": "route", "name": "Calculer l'itinéraire"},
+    {"id": "rate", "name": "Noter le conducteur"},
+    {"id": "moderate", "name": "Modérer les comptes"},
+    {"id": "pay_card", "name": "Payer par carte"},
+    {"id": "pay", "name": "Payer la course"}
+  ],
+  "relations": [
+    {"from": "driver", "to": "user", "type": "generalization"},
+    {"from": "passenger", "to": "user", "type": "generalization"},
+    {"from": "user", "to": "signup"},
+    {"from": "driver", "to": "publish"},
+    {"from": "passenger", "to": "search"},
+    {"from": "passenger", "to": "book"},
+    {"from": "passenger", "to": "rate"},
+    {"from": "passenger", "to": "pay"},
+    {"from": "admin", "to": "moderate"},
+    {"from": "maps", "to": "route"},
+    {"from": "publish", "to": "login", "type": "include"},
+    {"from": "book", "to": "login", "type": "include"},
+    {"from": "publish", "to": "route", "type": "include"},
+    {"from": "pay_card", "to": "pay", "type": "generalization"},
+    {"from": "rate", "to": "book", "type": "extend"}
+  ]
+}

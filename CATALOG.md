@@ -2,9 +2,9 @@
 
 # MySkills Catalog
 
-**200 skills · auto-generated index of every `SKILL.md` in this repository.**
+**217 skills · auto-generated index of every `SKILL.md` in this repository.**
 
-![Skills](https://img.shields.io/badge/Skills-200-61DAFB?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-217-61DAFB?style=for-the-badge)
 ![Generated](https://img.shields.io/badge/Generated-automatically-107c41?style=for-the-badge)
 
 </div>
@@ -17,14 +17,15 @@
 |----------|--------|
 | Agent & Plugin Development | 29 |
 | Documentation & Knowledge | 13 |
-| Frontend & Accessibility | 6 |
+| Frontend & Accessibility | 7 |
 | Integrations & Automation | 22 |
+| Other | 1 |
 | Output & Communication Style | 21 |
 | Research & Analysis | 11 |
 | Security & Red Teaming | 58 |
-| Software Engineering | 23 |
+| Software Engineering | 38 |
 | Workflow & Collaboration | 17 |
-| **Total** | **200** |
+| **Total** | **217** |
 
 ---
 
@@ -85,6 +86,7 @@
 | Skill | Description | Path |
 |-------|-------------|------|
 | `accessibility` | Design, implement, and audit inclusive digital products using WCAG 2.2 Level AA. Use when building or auditing UI that must meet WCAG 2.2 Level AA, or when reviewing a change for keyboard, contrast, or screen-reader s... | `accessibility/SKILL.md` |
+| `draw-your-font` | Turn a photo of handwriting into a real installable font (TTF/WOFF/WOFF2). Use when the user shares a photo of handwritten letters and wants a font, asks to "make my font", "handwriting font", "turn my handwriting int... | `draw-your-font/SKILL.md` |
 | `framer` | Use when the user wants to design, edit, analyze, or publish a website or web page — creating layouts, editing sections, updating text or images, querying site analytics, managing CMS collections and content, syncing... | `framer/SKILL.md` |
 | `framer-code-components` | Framer code component implementation guidance, platform constraints, layout annotations, property controls, and authoring best practices. Use only after loading the framer skill and reading the Components row of the g... | `framer-code-components/SKILL.md` |
 | `frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults. | `frontend-design/SKILL.md` |
@@ -117,6 +119,12 @@
 | `telegram-access` | Manage Telegram channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the Telegram channel. | `telegram-access/SKILL.md` |
 | `telegram-configure` | Set up the Telegram channel — save the bot token and review access policy. Use when the user pastes a Telegram bot token, asks to configure Telegram, asks "how do I set this up" or "who can reach me," or wants to chec... | `telegram-configure/SKILL.md` |
 | `wizard` | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or r... | `wizard/SKILL.md` |
+
+## Other
+
+| Skill | Description | Path |
+|-------|-------------|------|
+| `qcm-study-quiz` | Create self-contained HTML study quizzes (QCM) from the user's course material, in the "Billet de Tanger" template v2, following the fixed method in SCHOOL/quiz/README.md. Use when the user says "fais-moi un quiz", "f... | `qcm-study-quiz/SKILL.md` |
 
 ## Output & Communication Style
 
@@ -249,6 +257,21 @@
 | `setup-pre-commit` | Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/... | `setup-pre-commit/SKILL.md` |
 | `surgical-patch` | Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-relevant tests matter. | `surgical-patch/SKILL.md` |
 | `tdd` | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. | `tdd/SKILL.md` |
+| `uml-activity-diagram` | Create, review, and fix UML activity diagrams (diagramme d'activites) - actions, decisions and merges, fork/join parallelism, loops, swimlanes (partitions), start and end nodes - rendered to PNG/SVG with PlantUML. Use... | `uml-activity-diagram/SKILL.md` |
+| `uml-class-diagram` | Create, review, and fix UML class diagrams (diagramme de classes) - classes, attributes, operations, visibility, associations with multiplicities, aggregation, composition, inheritance, interfaces, abstract classes, e... | `uml-class-diagram/SKILL.md` |
+| `uml-communication-diagram` | Create, review, and fix UML communication diagrams (diagramme de communication, formerly collaboration diagram) - objects connected by links, with messages numbered in decimal order such as 1, 1.1, 1.2, 2 - rendered t... | `uml-communication-diagram/SKILL.md` |
+| `uml-component-diagram` | Create, review, and fix UML component diagrams (diagramme de composants) - components, provided and required interfaces (ball and socket), ports, assembly connectors, subsystems and dependencies - rendered to PNG/SVG... | `uml-component-diagram/SKILL.md` |
+| `uml-composite-structure-diagram` | Create, review, and fix UML composite structure diagrams (diagramme de structure composite) - the internal structure of a class or component as parts, ports, interfaces and connectors, nested inside the owner - render... | `uml-composite-structure-diagram/SKILL.md` |
+| `uml-deployment-diagram` | Create, review, and fix UML deployment diagrams (diagramme de deploiement) - nodes, devices, execution environments, artifacts, communication paths and protocols - rendered to PNG/SVG with PlantUML. Use whenever the u... | `uml-deployment-diagram/SKILL.md` |
+| `uml-diagram-chooser` | Pick the right UML diagram and plan a set of diagrams. Use whenever the user asks for UML without naming a diagram type, asks which UML diagram to use for something, wants a complete UML modelling (analysis and design... | `uml-diagram-chooser/SKILL.md` |
+| `uml-interaction-overview-diagram` | Create, review, and fix UML interaction overview diagrams (diagramme de vue d'ensemble des interactions) - an activity-style flow whose nodes are whole interactions (sequence diagrams referenced with ref), with decisi... | `uml-interaction-overview-diagram/SKILL.md` |
+| `uml-object-diagram` | Create, review, and fix UML object diagrams (diagramme d'objets) - instances with attribute values and the links between them, as a snapshot of a system at one moment - rendered to PNG/SVG with PlantUML. Use whenever... | `uml-object-diagram/SKILL.md` |
+| `uml-package-diagram` | Create, review, and fix UML package diagrams (diagramme de packages) - packages, nesting, dependencies such as import, access and merge, layered architecture and module organization - rendered to PNG/SVG with PlantUML... | `uml-package-diagram/SKILL.md` |
+| `uml-profile-diagram` | Create, review, and fix UML profile diagrams (diagramme de profils) - stereotypes, metaclasses, extension relationships and tagged values used to adapt UML to a domain or platform - rendered to PNG/SVG with PlantUML.... | `uml-profile-diagram/SKILL.md` |
+| `uml-sequence-diagram` | Create, review, and fix UML sequence diagrams (diagramme de sequence) - lifelines, synchronous and asynchronous messages, returns, activation bars, object creation and destruction, combined fragments (alt, opt, loop,... | `uml-sequence-diagram/SKILL.md` |
+| `uml-state-machine-diagram` | Create, review, and fix UML state machine diagrams (diagramme d'etats-transitions, statechart) - states, transitions with event [guard] / action, entry/exit/do activities, composite states, concurrent regions, history... | `uml-state-machine-diagram/SKILL.md` |
+| `uml-timing-diagram` | Create, review, and fix UML timing diagrams (diagramme de temps, chronogramme) - lifelines whose state changes along an explicit time axis, with duration constraints, clocks and binary signals - rendered to PNG/SVG wi... | `uml-timing-diagram/SKILL.md` |
+| `uml-use-case-diagram` | Create, review, and fix UML use case diagrams (diagrammes de cas d'utilisation) - actors, use cases, system boundary, association, include, extend, generalization - and export them as SVG, PNG, or PlantUML. Make sure... | `uml-use-case-diagram/SKILL.md` |
 | `verify-and-stop` | Prove existing work meets acceptance conditions without expanding scope. Use for validation-only tasks, completion checks, focused gate runs, and last-mile proof. | `verify-and-stop/SKILL.md` |
 
 ## Workflow & Collaboration

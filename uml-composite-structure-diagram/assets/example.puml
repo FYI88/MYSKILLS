@@ -1,0 +1,14 @@
+@startuml
+title Structure composite – Service Commande
+component "Service Commande" as sc {
+  portin "demande" as pin
+  portout "paiement" as pout
+  component "gp : GestionnairePanier" as gp
+  component "cp : CalculateurPrix" as cp
+  component "val : Validateur" as val
+  gp --> cp : tarif
+  gp --> val : contrôle
+}
+pin --> gp
+cp --> pout
+@enduml

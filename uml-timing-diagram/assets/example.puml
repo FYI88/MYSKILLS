@@ -1,0 +1,18 @@
+@startuml
+title Chronogramme – Commande et paiement
+robust "Commande" as C
+concise "Paiement" as P
+@0
+C is Panier
+P is Inactif
+@100
+C is Attente
+@200
+P is Autorisation
+@350
+C is Payée
+P is Inactif
+@500
+C is Expédiée
+C@200 <-> @350 : {150 ms}
+@enduml

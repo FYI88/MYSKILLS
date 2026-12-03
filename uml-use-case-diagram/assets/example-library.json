@@ -1,0 +1,35 @@
+{
+  "title": "Library Management System",
+  "system": "Library System",
+  "actors": [
+    {"id": "member", "name": "Member"},
+    {"id": "librarian", "name": "Librarian"},
+    {"id": "pay", "name": "Payment Gateway", "kind": "system", "side": "right"}
+  ],
+  "use_cases": [
+    {"id": "search", "name": "Search catalogue"},
+    {"id": "borrow", "name": "Borrow a book"},
+    {"id": "return", "name": "Return a book"},
+    {"id": "reserve", "name": "Reserve a book"},
+    {"id": "fine", "name": "Pay overdue fine"},
+    {"id": "manage", "name": "Manage catalogue"},
+    {"id": "register", "name": "Register member"},
+    {"id": "auth", "name": "Authenticate"},
+    {"id": "remind", "name": "Send overdue reminder"}
+  ],
+  "relations": [
+    {"from": "member", "to": "search"},
+    {"from": "member", "to": "borrow"},
+    {"from": "member", "to": "return"},
+    {"from": "member", "to": "reserve"},
+    {"from": "member", "to": "fine"},
+    {"from": "librarian", "to": "manage"},
+    {"from": "librarian", "to": "register"},
+    {"from": "librarian", "to": "return"},
+    {"from": "pay", "to": "fine"},
+    {"from": "borrow", "to": "auth", "type": "include"},
+    {"from": "reserve", "to": "auth", "type": "include"},
+    {"from": "manage", "to": "auth", "type": "include"},
+    {"from": "remind", "to": "return", "type": "extend"}
+  ]
+}

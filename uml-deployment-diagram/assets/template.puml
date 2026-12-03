@@ -1,0 +1,13 @@
+@startuml
+' TODO: nodes = hardware / execution environments, artifacts = deployed files. Label every path with its protocol.
+title TODO titre
+node "Client" <<device>> {
+  artifact "Application cliente" as client
+}
+node "Serveur" <<execution environment>> {
+  artifact "application.jar" as app
+}
+database "Base de données" as db
+client --> app : HTTPS
+app --> db : JDBC
+@enduml

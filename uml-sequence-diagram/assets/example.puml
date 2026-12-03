@@ -1,0 +1,35 @@
+@startuml
+title Séquence – Recherche rapide d'un ouvrage (scénario nominal)
+autonumber
+actor ":Internaute" as I
+participant ":Site Web" as S
+participant ":Catalogue" as C
+
+I -> S : lancerRechercheRapide(motsClés)
+activate S
+S -> C : rechercher(motsClés)
+activate C
+C --> S : listeOuvrages
+deactivate C
+note right of S : tri par date de parution décroissante
+S --> I : afficherPageRésultats(listeOuvrages)
+deactivate S
+
+I -> S : sélectionnerOuvrage(idOuvrage)
+activate S
+S -> C : getFiche(idOuvrage)
+activate C
+C --> S : ficheDétaillée
+deactivate C
+S --> I : afficherFiche(ficheDétaillée)
+deactivate S
+
+alt aucun résultat
+  S --> I : afficherMessage("Aucun ouvrage")
+else plusieurs résultats
+  loop navigation dans les pages
+    I -> S : naviguerPage(n)
+    S --> I : afficherPage(n)
+  end
+end
+@enduml

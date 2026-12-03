@@ -1,0 +1,9 @@
+@startuml
+' TODO: dependencies point from the dependent package to the one it uses; avoid cycles.
+title TODO titre
+package "Couche haute" as haut {
+}
+package "Couche basse" as bas {
+}
+haut ..> bas : <<import>>
+@enduml

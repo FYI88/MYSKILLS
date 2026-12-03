@@ -1,0 +1,9 @@
+@startuml
+' TODO: one link per pair of objects; list its messages one per line, numbered (1, 1.1, 2 ...).
+title TODO titre
+object ":A" as A
+object ":B" as B
+object ":C" as C
+A -- B : "1: message1() ->\n2: résultat <-"
+B -- C : "1.1: valeur := message2() ->"
+@enduml

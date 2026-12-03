@@ -1,0 +1,11 @@
+@startuml
+' TODO: stereotypes extend metaclasses; tagged values are the stereotype's attributes.
+title TODO titre
+package "MonProfil" <<profile>> {
+  class Class <<metaclass>>
+  class MonStéréotype <<stereotype>> {
+    +valeurEtiquetée : String
+  }
+  MonStéréotype --|> Class : <<extends>>
+}
+@enduml

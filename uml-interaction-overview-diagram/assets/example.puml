@@ -1,0 +1,20 @@
+@startuml
+title Vue d'ensemble des interactions – Recherche et achat d'un ouvrage
+start
+#LightYellow:ref\nRecherche rapide;
+if (Ouvrage trouvé ?) then (oui)
+  #LightYellow:ref\nConsulter la fiche;
+  if (Acheter ?) then (oui)
+    #LightYellow:ref\nMettre au panier;
+    #LightYellow:ref\nPasser commande;
+  else (non)
+  endif
+else (non)
+  if (Recherche avancée ?) then (oui)
+    #LightYellow:ref\nRecherche avancée;
+  else (non)
+    :Abandon;
+  endif
+endif
+stop
+@enduml

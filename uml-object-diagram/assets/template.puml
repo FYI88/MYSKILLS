@@ -1,0 +1,11 @@
+@startuml
+' TODO: concrete instances with real values; only links allowed by the class diagram.
+title TODO titre
+object "o1 : ClasseA" as o1 {
+  attribut = valeur
+}
+object "o2 : ClasseB" as o2 {
+  attribut = valeur
+}
+o1 --> o2 : rôle
+@enduml

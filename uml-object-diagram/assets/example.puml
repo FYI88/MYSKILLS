@@ -1,0 +1,21 @@
+@startuml
+title Objets – Instantané d'une commande
+object "c1 : Client" as c1 {
+  nom = "Dupont"
+  adresse = "12 rue des Lilas"
+}
+object "cmd1 : Commande" as cmd1 {
+  date = 2025-12-16
+  statut = PAYEE
+}
+object "l1 : LignePanier" as l1 {
+  quantité = 2
+}
+object "o1 : Ouvrage" as o1 {
+  titre = "UML 2 en pratique"
+  prix = 39.90
+}
+c1 --> cmd1 : passe
+cmd1 *-- l1
+l1 --> o1
+@enduml

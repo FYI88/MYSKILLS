@@ -1,0 +1,16 @@
+@startuml
+title Déploiement – Librairie en ligne
+node "Poste client" <<device>> {
+  artifact "Navigateur Web" as nav
+}
+node "Serveur applicatif" <<execution environment>> {
+  artifact "librairie.war" as war
+}
+node "Serveur de données" <<device>> {
+  database "PostgreSQL" as db
+}
+cloud "Passerelle de paiement" as pay
+nav --> war : HTTPS
+war --> db : JDBC
+war --> pay : HTTPS / API
+@enduml

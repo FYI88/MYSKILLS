@@ -1,0 +1,26 @@
+@startuml
+' TODO: one scenario per diagram. Order participants as they first act.
+title TODO titre – scénario
+autonumber
+actor ":Acteur" as A
+participant ":Interface" as I
+participant ":Contrôleur" as C
+participant ":Entité" as E
+
+A -> I : action(args)
+activate I
+I -> C : opération(args)
+activate C
+C -> E : opération()
+E --> C : résultat
+C --> I : résultat
+deactivate C
+I --> A : affichage
+deactivate I
+
+alt condition
+  A -> I : alternative()
+else sinon
+  A -> I : autreChemin()
+end
+@enduml

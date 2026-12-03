@@ -1,0 +1,35 @@
+@startuml
+title Activité – Passer une commande
+|Client|
+start
+:Consulter le panier;
+:Valider le panier;
+|Système|
+:Vérifier la disponibilité des ouvrages;
+if (Tous les ouvrages disponibles ?) then (oui)
+  |Client|
+  :Saisir l'adresse de livraison;
+  :Choisir le mode de paiement;
+  |Système|
+  fork
+    :Débiter le paiement;
+  fork again
+    :Réserver le stock;
+  end fork
+  if (Paiement accepté ?) then (oui)
+    :Créer la commande;
+    :Envoyer la confirmation;
+    |Client|
+    :Recevoir la confirmation;
+    stop
+  else (non)
+    |Client|
+    :Être informé du refus;
+    stop
+  endif
+else (non)
+  |Client|
+  :Retirer les ouvrages indisponibles;
+  stop
+endif
+@enduml

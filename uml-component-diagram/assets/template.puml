@@ -1,0 +1,16 @@
+@startuml
+' TODO: components talk through interfaces: lollipop = provided, socket = required.
+skinparam componentStyle uml2
+title TODO titre
+package "Couche 1" {
+  [Composant A] as a
+}
+package "Couche 2" {
+  [Composant B] as b
+}
+() "IInterface" as i
+' B fournit IInterface
+b -() i
+' A requiert IInterface
+a --( i
+@enduml

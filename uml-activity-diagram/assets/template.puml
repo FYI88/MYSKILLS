@@ -1,0 +1,20 @@
+@startuml
+' TODO: one lane per actor/system. Every decision needs guards on all branches.
+title TODO titre
+|Acteur|
+start
+:Première action;
+|Système|
+:Traiter la demande;
+if (Condition ?) then (oui)
+  :Action si oui;
+else (non)
+  :Action si non;
+endif
+fork
+  :Branche parallèle 1;
+fork again
+  :Branche parallèle 2;
+end fork
+stop
+@enduml

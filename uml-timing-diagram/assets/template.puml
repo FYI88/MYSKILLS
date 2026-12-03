@@ -1,0 +1,14 @@
+@startuml
+' TODO: same time unit everywhere; state names must match the state machine.
+title TODO titre
+robust "Objet A" as A
+concise "Objet B" as B
+@0
+A is Repos
+B is Inactif
+@100
+A is Actif
+@250
+B is Occupé
+A@100 <-> @250 : {150 ms}
+@enduml

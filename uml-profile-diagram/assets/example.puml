@@ -1,0 +1,19 @@
+@startuml
+title Profil UML – Persistance
+package "ProfilPersistance" <<profile>> {
+  class Class <<metaclass>>
+  class Property <<metaclass>>
+  class Entity <<stereotype>> {
+    +tableName : String
+  }
+  class Column <<stereotype>> {
+    +nullable : boolean
+    +length : int
+  }
+  class Id <<stereotype>>
+  Entity --|> Class : <<extends>>
+  Column --|> Property : <<extends>>
+  Id --|> Column
+}
+note right of Entity : Contrainte : tableName non vide
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+' TODO: one owner; outside connections go through ports, never straight to inner parts.
+title TODO titre
+component "Propriétaire" as o {
+  portin "entrée" as pin
+  portout "sortie" as pout
+  component "p1 : TypeA" as p1
+  component "p2 : TypeB" as p2
+  p1 --> p2 : connecteur
+}
+pin --> p1
+p2 --> pout
+@enduml

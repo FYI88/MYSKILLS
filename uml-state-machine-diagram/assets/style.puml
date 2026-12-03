@@ -1,0 +1,50 @@
+' uml-theme: shared look for all UML skills (indigo palette, matches the use case skill)
+skinparam dpi 150
+skinparam shadowing false
+skinparam roundCorner 8
+skinparam defaultFontName "DejaVu Sans"
+skinparam ArrowColor #374151
+skinparam titleFontStyle bold
+skinparam NoteBackgroundColor #FFFBEA
+skinparam NoteBorderColor #C9B458
+skinparam class {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam object {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam component {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam package {
+  BackgroundColor #F8FAFC
+  BorderColor #374151
+}
+skinparam node {
+  BackgroundColor #F8FAFC
+  BorderColor #374151
+}
+skinparam artifact {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam database {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam state {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam activity {
+  BackgroundColor #EEF2FF
+  BorderColor #4338CA
+}
+skinparam sequence {
+  ParticipantBackgroundColor #EEF2FF
+  ParticipantBorderColor #4338CA
+  LifeLineBorderColor #6B7280
+}

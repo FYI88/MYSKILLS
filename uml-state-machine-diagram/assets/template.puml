@@ -1,0 +1,12 @@
+@startuml
+' TODO: states are conditions (adjectives / participles), transitions are event [guard] / action.
+title TODO titre
+state "État A" as A
+state "État B" as B
+
+[*] --> A
+A --> B : événement [garde] / action
+B --> A : autreÉvénement
+B --> [*]
+A : entry / actionÀLEntrée()
+@enduml

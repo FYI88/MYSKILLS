@@ -1,0 +1,27 @@
+@startuml
+' TODO: title, then classes, then relationships. Delete what you do not need.
+left to right direction
+hide empty members
+skinparam classAttributeIconSize 0
+title TODO titre
+
+abstract class Parent {
+  - attribut : Type
+}
+class Enfant {
+  - attribut : Type
+  + operation(param : Type) : Retour
+}
+class Autre
+enum Etat {
+  VALEUR_1
+  VALEUR_2
+}
+
+' généralisation
+Parent <|-- Enfant
+' composition
+Enfant "1" *-- "0..*" Autre
+' association navigable
+Enfant "*" --> "1" Parent : nom >
+@enduml

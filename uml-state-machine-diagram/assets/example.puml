@@ -1,0 +1,24 @@
+@startuml
+title États – Commande
+state "En attente de paiement" as Attente
+state "Payée" as Payee
+state "Annulée" as Annulee
+
+[*] --> Panier
+Panier --> Attente : valider() [panier non vide]
+Attente : entry / démarrerMinuteur()
+Attente --> Annulee : paiementRefusé
+Attente --> Annulee : after(24 h)
+Attente --> Payee : paiementAccepté / envoyerConfirmation()
+state Payee {
+  state "Préparation" as Preparation
+  state "Expédiée" as Expediee
+  state "Livrée" as Livree
+  [*] --> Preparation
+  Preparation --> Expediee : colisRemis
+  Expediee --> Livree : livraisonConfirmée
+  Livree --> [*]
+}
+Payee --> [*]
+Annulee --> [*]
+@enduml
